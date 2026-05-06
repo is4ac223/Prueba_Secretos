@@ -1,7 +1,6 @@
-# Variables de entorno
-.env
-.env.local
-.env.*.local
+# Variables de entorno y secretos
+.env.keys
+.env.*.keys
 
 # Archivos del sistema
 .DS_Store
@@ -28,6 +27,9 @@ logs/
 
 # Secretos y credenciales
 *.pem
+*.key
+secrets/
+credentials.json
 *.key
 secrets/
 credentials.json
