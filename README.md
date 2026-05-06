@@ -6,7 +6,7 @@ Una aplicación simple de API REST con Express.js para crear, leer, actualizar y
 
 ```
 app-notas/
-├── .env                 # Variables de entorno (NO subir a Git) ⚠️
+├── .env                 # Variables de entorno encriptadas
 ├── .env.example         # Plantilla de variables (se sube a Git)
 ├── .gitignore           # Configuración para ignorar archivos
 ├── package.json         # Dependencias del proyecto
