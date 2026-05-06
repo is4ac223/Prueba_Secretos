@@ -24,11 +24,21 @@ npm install
 
 ### 2. Configurar variables de entorno
 
-```bash
-# Copiar la plantilla
-cp .env.example .env
+**⚠️ Nota importante: El archivo `.env` está encriptado con dotenvx**
 
-# Editar el archivo .env con tus valores reales
+- **`.env`** - Archivo encriptado (no editable directamente)
+- **`.env.keys`** - Contiene la clave privada para desencriptar (⛔ NO SUBIR A GIT)
+
+Para desencriptar automáticamente el `.env`, la aplicación usa `@dotenvx/dotenvx` que:
+
+1. Lee la clave privada de `.env.keys`
+2. Desencripta el contenido de `.env`
+3. Carga las variables en `process.env`
+
+Si necesitas agregar nuevas variables encriptadas, usa:
+
+```bash
+npx dotenvx set VARIABLE_NAME "valor"
 ```
 
 ### 3. Ejecutar el proyecto
