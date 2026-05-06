@@ -1,0 +1,21 @@
+{
+  "name": "app-notas",
+  "version": "1.0.0",
+  "description": "Aplicación simple de notas con Express",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "notas",
+    "express",
+    "app"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2"
+  }
+}

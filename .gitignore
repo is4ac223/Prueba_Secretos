@@ -1,0 +1,33 @@
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Dependencias
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de compilación
+dist/
+build/
+
+# Logs
+logs/
+*.log
+
+# Secretos y credenciales
+*.pem
+*.key
+secrets/
+credentials.json
